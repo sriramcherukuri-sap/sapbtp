@@ -1,0 +1,34 @@
+GET http://localhost:4004/odata/v4/book-srv/
+### 
+GET http://localhost:4004/odata/v4/book-srv/Bookset(12560a8a-745b-49e1-81f0-a2ffa7b90fbb) 
+
+###
+POST http://localhost:4004/odata/v4/book-srv/Bookset
+Content-Type: application/json
+
+{
+  "Title": "CAPM Guide",
+  "author": "Bala",
+  "price": -44.43,
+  "publishedDate": "2025-06-15T10:30:00Z",
+  "digitalcopy": true
+}
+
+###
+PUT http://localhost:4004/odata/v4/book-srv/Bookset(8fcaa6f6-3e83-4faf-90fd-dc005f96dc67)
+Content-Type: application/json
+
+{
+     "Title": "CAPM BackendDevelopment Guide",
+  "author": "Sriram",
+  "price": 919.99,
+  "publishedDate": "2025-06-15T10:30:00Z",
+  "digitalcopy": true
+}
+
+###
+GET http://localhost:4004/odata/v4/book-srv/Bookset
+
+
+###
+DELETE http://localhost:4004/odata/v4/book-srv/Bookset(63d09f2b-07c3-4b7e-9207-d95fbd438a2c)

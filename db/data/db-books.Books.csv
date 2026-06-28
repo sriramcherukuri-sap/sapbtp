@@ -1,0 +1,6 @@
+ID,Title,author,price,publishedDate,digitalcopy
+a55cb89a-4bfc-44ef-8070-ab48d0798d59,The Pragmatic Programmer,Andrew Hunt,799.99,2023-01-15T10:00:00Z,true
+a811fb4e-2fa8-4478-8daf-673ee3a756a9,Clean Code,Robert C. Martin,650.50,2022-05-20T09:30:00Z,true
+e0440f5f-31b9-4cbc-9e8c-6aaca6091fe8,Design Patterns,Erich Gamma,899.00,2021-08-10T14:15:00Z,false
+63d09f2b-07c3-4b7e-9207-d95fbd438a2c,Introduction to Algorithms,Thomas H. Cormen,1200.75,2020-11-25T12:00:00Z,true
+12560a8a-745b-49e1-81f0-a2ffa7b90fbb,JavaScript The Good Parts,Douglas Crockford,499.99,2024-02-05T16:45:00Z,false
